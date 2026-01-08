@@ -1,0 +1,89 @@
+﻿<section class="section-b-space ratio_asos">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="theme-tab">
+                    <ul class="tabs tab-title2">
+                        <li class="current"><a href="tab-1">new arrival</a></li>
+                        <li><a href="tab-2">top sell</a></li>
+                    </ul>
+                    <div class="tab-content-cls">
+                        <div id="tab-1" class="tab-content active default">
+                            <div class="g-3 g-md-4 row row-cols-2 row-cols-md-3 row-cols-xl-4">
+                                @for (int i = 1; i <= 8; i++)
+                                {
+                                    <div>
+                                        <div class="basic-product theme-product-5">
+                                            <div class="img-wrapper">
+                                                <a href="#!"><img src="~/assets/images/electronics-1/product/@(i).jpg" class="img-fluid blur-up lazyload" alt=""></a>
+                                                <div class="cart-info">
+                                                    <button data-bs-toggle="modal" data-bs-target="#addtocart" title="Add to cart"><i class="ri-shopping-cart-line"></i></button>
+                                                    <a href="#!" title="Add to Wishlist"><i class="ri-heart-line"></i></a>
+                                                    <a href="#quickView" data-bs-toggle="modal" title="Quick View"><i class="ri-eye-line"></i></a>
+                                                    <a href="compare.html" title="Compare"><i class="ri-loop-left-line"></i></a>
+                                                </div>
+                                            </div>
+                                            <div class="product-detail">
+                                                <div class="brand-w-color"><a class="product-title" href="#!">Digital Haven</a></div>
+
+                                                <div class="rating">
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                </div>
+
+                                                <h6>Digital Product @i</h6>
+
+                                                <h4 class="price">
+                                                    $150.50
+                                                    <del>$180.00</del>
+                                                    <span class="discounted-price">20% Off</span>
+                                                </h4>
+                                            </div>
+                                        </div>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+
+                        <div id="tab-2" class="tab-content">
+                            <div class="g-3 g-md-4 row row-cols-2 row-cols-md-3 row-cols-xl-4">
+                                @for (int i = 5; i <= 8; i++)
+                                {
+                                    <div>
+                                        <div class="basic-product theme-product-5">
+                                            <div class="img-wrapper">
+                                                <a href="#!"><img src="~/assets/images/electronics-1/product/@(i).jpg" class="img-fluid blur-up lazyload" alt=""></a>
+                                                <div class="cart-info">
+                                                    <button data-bs-toggle="modal" data-bs-target="#addtocart" title="Add to cart"><i class="ri-shopping-cart-line"></i></button>
+                                                    <a href="#!" title="Add to Wishlist"><i class="ri-heart-line"></i></a>
+                                                    <a href="#quickView" data-bs-toggle="modal" title="Quick View"><i class="ri-eye-line"></i></a>
+                                                </div>
+                                            </div>
+                                            <div class="product-detail">
+                                                <div class="brand-w-color"><a class="product-title" href="#!">Tech World</a></div>
+
+                                                <div class="rating">
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                    <i class="fa fa-star"></i>
+                                                </div>
+
+                                                <h6>Top Selling @i</h6>
+                                                <h4 class="price">$200.00 <del>$250.00</del></h4>
+                                            </div>
+                                        </div>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

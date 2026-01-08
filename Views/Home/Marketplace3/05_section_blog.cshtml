@@ -1,0 +1,28 @@
+﻿<section class="blog ratio2_3 gym-blog section-b-space overflow-hidden">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="slide-3 no-arrow slick-default-margin">
+                    @for (int i = 1; i <= 4; i++)
+                    {
+                        <div class="col-md-12">
+                            <a href="#!">
+                                <div class="classic-effect">
+                                    <div>
+                                        <img alt="" src="~/assets/images/marketplace-3/blog/@(i > 3 ? 1 : i).png" class="img-fluid blur-up lazyload bg-img">
+                                        <span></span>
+                                    </div>
+                                </div>
+                            </a>
+                            <div class="blog-details">
+                                <h4>25 January 2018</h4>
+                                <a href="#!"><p>Lorem ipsum dolor sit consectetur adipiscing elit,</p></a>
+                                <h6>by: John Dio , 2 Comment</h6>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

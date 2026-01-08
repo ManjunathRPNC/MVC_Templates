@@ -1,0 +1,38 @@
+﻿<section class="bag-product ratio_square">
+    <div class="container">
+        <div class="tools-product-4 product-m no-arrow">
+            @for (int i = 1; i <= 6; i++)
+            {
+                <div>
+                    <div class="basic-product theme-product-11">
+                        <div class="img-wrapper">
+                            <a href="product-page(accordian).html"><img src="~/assets/images/jewellery-1/product/@(i).jpg" class="img-fluid blur-up lazyload bg-img" alt=""></a>
+                            <div class="cart-info">
+                                <a href="javascript:void(0)" title="Add to Wishlist"><i class="ri-heart-line"></i></a>
+                                <a href="#quickView" data-bs-toggle="modal" title="Quick View"><i class="ri-eye-line"></i></a>
+                                <a href="compare.html" title="Compare"><i class="ri-loop-left-line"></i></a>
+                            </div>
+                            <label class="trending-label-product11">Trending</label>
+                        </div>
+                        <div class="product-detail">
+                            <a class="product-title" href="product-page(accordian).html">Sparkle Palace</a>
+                            <h6>Diamond Necklace</h6>
+                            <h4 class="price">$ 78.90</h4>
+                            <div class="rating-w-count mb-0 mt-2">
+                                <div class="rating"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
+                                <span>(10)</span>
+                            </div>
+                        </div>
+                        <div class="abs-product">
+                            <div class="product-detail mt-0">
+                                <a class="product-title" href="product-page(accordian).html">Sparkle Palace</a>
+                                <h4 class="price">$ 78.90</h4>
+                            </div>
+                            <a href="cart.html" class="add-cart-btn">Add to cart</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>

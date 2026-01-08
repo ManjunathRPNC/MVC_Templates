@@ -1,0 +1,36 @@
+﻿<section class="ratio_asos">
+    <div class="container">
+        <div class="row">
+            <div class="col-xl-3 col-lg-4">
+                <div class="product-left-title">
+                    <div><h3>Biggest offer of the sale</h3><p>Discover the latest trends and styles at Fir-Gear Central.</p><a href="category-page.html" class="btn btn-outline btn-sm">view all product</a></div>
+                </div>
+            </div>
+            <div class="col-xl-9 col-lg-8">
+                <div class="custom-arrow-3 product-m no-arrow">
+                    @for (int i = 9; i <= 13; i++)
+                    {
+                        <div class="basic-product theme-product-1">
+                            <div class="overflow-hidden">
+                                <div class="img-wrapper">
+                                    <a href="#!"><img src="~/assets/images/fashion-7/product/@(i).jpg" class="img-fluid blur-up lazyload" alt=""></a>
+                                    <div class="rating-label"><i class="ri-star-fill"></i><span>4.5</span></div>
+                                    <div class="cart-info">
+                                        <a href="#!" title="Add to Wishlist" class="wishlist-icon"><i class="ri-heart-line"></i></a>
+                                        <button data-bs-toggle="modal" data-bs-target="#addtocart" title="Add to cart"><i class="ri-shopping-cart-line"></i></button>
+                                        <a href="#quickView" data-bs-toggle="modal" title="Quick View"><i class="ri-eye-line"></i></a>
+                                        <a href="compare.html" title="Compare"><i class="ri-loop-left-line"></i></a>
+                                    </div>
+                                </div>
+                                <div class="product-detail">
+                                    <a class="product-title" href="#!">Couture Edge</a>
+                                    <h4 class="quantity"><span>1 x $6.74</span></h4>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

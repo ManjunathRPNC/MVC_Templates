@@ -1,0 +1,62 @@
+﻿<section class="container container-lg">
+    <div class="row">
+        <div class="col-12"><div class="title1 wo-border"><h4>recent story</h4><h2 class="title-inner1 font-cormorant">trending products</h2></div></div>
+        <div class="col-xl-2">
+            <header class="left-header left-header-relative">
+                <div class="metro">
+                    <div class="main-menu">
+                        <div class="menu-left">
+                            <div id="mySidenav" class="sidenav">
+                                <a href="javascript:void(0)" class="sidebar-overlay" onclick="closeNav()"></a>
+                                <nav class="sidebar-unset">
+                                    <div class="d-xl-none d-block" onclick="closeNav()"><div class="sidebar-back text-start"><i class="fa fa-angle-left pe-2"></i> Back</div></div>
+                                    <div class="left-sidebar_center">
+                                        <ul id="sub-menu" class="sm pixelstrap sm-vertical">
+                                            <li><a href="#!">What's New</a></li>
+                                            <li><a href="#!">Trending now</a></li>
+                                            <li><a href="#!">On sale</a></li>
+                                            <li><a href="#!">Today's Deal</a></li>
+                                            <li><a href="#!">Clothing</a></li>
+                                            <li><a href="#!">Accessories</a></li>
+                                        </ul>
+                                    </div>
+                                </nav>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+        </div>
+        <div class="col-xl-10">
+            <div class="ratio_asos">
+                <div class="container p-0">
+                    <div class="g-3 g-md-4 row row-cols-2 row-cols-md-3 row-cols-xl-4">
+                        @for (int i = 5; i <= 12; i++)
+                        {
+                            <div>
+                                <div class="basic-product theme-product-1">
+                                    <div class="overflow-hidden">
+                                        <div class="img-wrapper">
+                                            <a href="product-page(accordian).html"><img src="~/assets/images/fashion-1/product/@(i).jpg" class="img-fluid blur-up lazyload" alt=""></a>
+                                            <div class="rating-label"><i class="fa fa-star"></i><span>4.5</span></div>
+                                            <div class="cart-info">
+                                                <a href="#!" title="Add to Wishlist" class="wishlist-icon"><i class="ri-heart-line"></i></a>
+                                                <button data-bs-toggle="modal" data-bs-target="#addtocart" title="Add to cart"><i class="ri-shopping-cart-line"></i></button>
+                                                <a href="#quickView" data-bs-toggle="modal" title="Quick View"><i class="ri-eye-line"></i></a>
+                                                <a href="compare.html" title="Compare"><i class="ri-loop-left-line"></i></a>
+                                            </div>
+                                        </div>
+                                        <div class="product-detail">
+                                            <div><div class="brand-w-color"><a class="product-title" href="#!">Couture Edge</a></div><h6>Tie and Dye Chiffon Top</h6><h4 class="price">$ 2.79 <del>$3.00</del><span class="discounted-price"> 7% Off</span></h4></div>
+                                            <ul class="offer-panel"><li><span class="offer-icon"><i class="ri-discount-percent-fill"></i></span> Limited Time Offer: 5% off</li></ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

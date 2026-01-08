@@ -1,0 +1,34 @@
+﻿<div class="tap-top">
+    <div><i class="ri-arrow-up-double-line"></i></div>
+</div>
+<script src="../assets/js/jquery-3.3.1.min.js"></script>
+
+<script src="../assets/js/menu.js"></script>
+
+<script src="../assets/js/lazysizes.min.js"></script>
+
+<script src="../assets/js/slick.js"></script>
+
+<script src="../assets/js/bootstrap.bundle.min.js"></script>
+
+<script src="../assets/js/bootstrap-notify.min.js"></script>
+
+<script src="../assets/js/theme-setting.js"></script>
+<script src="../assets/js/script.js"></script>
+
+<script>
+    // Trigger Newsletter Modal on Page Load
+    $(window).on('load', function () {
+        setTimeout(function () {
+            $('#exampleModal').modal('show');
+        }, 2500); // 2.5 seconds delay so it doesn't pop up instantly
+    });
+
+    function openCart() {
+        document.getElementById("cart_side").classList.add('open-side');
+    }
+
+    function closeCart() {
+        document.getElementById("cart_side").classList.remove('open-side');
+    }
+</script>

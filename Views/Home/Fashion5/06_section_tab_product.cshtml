@@ -1,0 +1,49 @@
+﻿<div class="title2 section-t-space">
+    <h2 class="title-inner2">special products</h2>
+</div>
+<section class="section-b-space pt-0 ratio_asos">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="theme-tab">
+                    <ul class="tabs tab-title">
+                        <li class="current"><a href="tab-4">BIKINIWEAR</a></li>
+                        <li><a href="tab-5">PANTIES</a></li>
+                        <li><a href="tab-6">SHAPEWEAR</a></li>
+                    </ul>
+                    <div class="tab-content-cls">
+                        @for (int tab = 4; tab <= 6; tab++)
+                        {
+                            <div id="tab-@tab" class="tab-content @(tab == 4 ? "active default" : "")">
+                                <div class="g-3 g-md-4 row row-cols-2 row-cols-md-3 row-cols-xl-4">
+                                    @for (int i = 1; i <= 4; i++)
+                                    {
+                                        int imgIndex = (tab == 4) ? i : (tab == 5) ? i + 4 : i + 8;
+                                        <div>
+                                            <div class="basic-product theme-product-5">
+                                                <div class="img-wrapper">
+                                                    <a href="product-page(accordian).html"><img src="~/assets/images/fashion-5/product/@(imgIndex).jpg" class="img-fluid blur-up lazyload" alt=""></a>
+                                                    <div class="cart-info">
+                                                        <button data-bs-toggle="modal" data-bs-target="#addtocart" title="Add to cart"><i class="ri-shopping-cart-line"></i></button>
+                                                        <a href="wishlist.html" title="Add to Wishlist"><i class="ri-heart-line"></i></a>
+                                                        <a href="#quickView" data-bs-toggle="modal" title="Quick View"><i class="ri-eye-line"></i></a>
+                                                        <a href="compare.html" title="Compare"><i class="ri-loop-left-line"></i></a>
+                                                    </div>
+                                                </div>
+                                                <div class="product-detail">
+                                                    <div class="brand-w-color"><div class="rating-w-count mb-0 d-sm-inline-flex d-none"><div class="rating"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><span>(10)</span></div></div>
+                                                    <h6 class="product-title">Lace Bra Product @imgIndex</h6>
+                                                    <h4 class="price">$ 20.00 <del>$28.00</del><span class="discounted-price"> 12% Off </span></h4>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    }
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

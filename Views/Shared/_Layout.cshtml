@@ -1,0 +1,68 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="multikart">
+    <meta name="keywords" content="multikart">
+    <meta name="author" content="multikart">
+
+    <link rel="icon" href="@(ViewData["Favicon"] ?? "~/assets/images/favicon.png")" type="image/x-icon">
+    <link rel="shortcut icon" href="@(ViewData["Favicon"] ?? "~/assets/images/favicon.png")" type="image/x-icon">
+
+    <title>@ViewData["Title"] - Multikart</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap">
+
+    <link rel="stylesheet" type="text/css" href="~/assets/css/vendors/font-awesome.css">
+    <link rel="stylesheet" type="text/css" href="~/assets/css/vendors/remixicon.css">
+    <link rel="stylesheet" type="text/css" href="~/assets/css/vendors/slick.css">
+    <link rel="stylesheet" type="text/css" href="~/assets/css/vendors/animate.css">
+    <link rel="stylesheet" type="text/css" href="~/assets/css/vendors/themify-icons.css">
+    <link rel="stylesheet" type="text/css" href="~/assets/css/vendors/bootstrap.css">
+    <link rel="stylesheet" type="text/css" href="~/assets/css/style.css">
+
+    @await RenderSectionAsync("Styles", required: false)
+</head>
+
+<body class="@(ViewData["BodyClass"] ?? "theme-color-1")">
+
+    @RenderBody()
+
+    <script src="~/assets/js/jquery-3.3.1.min.js"></script>
+    <script src="~/assets/js/jquery-ui.min.js"></script>
+    <script src="~/assets/js/jquery.exitintent.js"></script>
+    <script src="~/assets/js/exit.js"></script>
+    <script src="~/assets/js/slick.js"></script>
+    <script src="~/assets/js/menu.js"></script>
+    <script src="~/assets/js/lazysizes.min.js"></script>
+    <script src="~/assets/js/bootstrap.bundle.min.js"></script>
+    <script src="~/assets/js/bootstrap-notify.min.js"></script>
+    <script src="~/assets/js/fly-cart.js"></script>
+    <script src="~/assets/js/theme-setting.js"></script>
+    <script src="~/assets/js/script.js"></script>
+
+    <script>
+        $(window).on('load', function () {
+            setTimeout(function () {
+                $('#exampleModal').modal('show');
+            }, 2500);
+        });
+
+        // Common search function needed by headers
+        function openSearch() {
+            var searchModal = document.getElementById("searchModal");
+            if(searchModal){
+                searchModal.classList.add("show");
+                searchModal.style.display = "block";
+            }
+        }
+    </script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

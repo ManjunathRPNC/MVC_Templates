@@ -1,0 +1,41 @@
+﻿<section class="section-b-space ratio_asos">
+    <div class="container p-0">
+        <div class="title1">
+            <h4>special offer</h4>
+            <h2 class="title-inner1">top collection</h2>
+        </div>
+        <div class="row">
+            <div class="col-xl-6 m-auto">
+                <div class="product-para">
+                    <p class="text-center">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <div class="product-4 product-m no-arrow">
+                    @for (int i = 5; i <= 8; i++)
+                    {
+                        <div class="basic-product">
+                            <div class="img-wrapper">
+                                <a href="product-page(accordian).html"><img src="~/assets/images/fashion-1/product/@(i).jpg" class="img-fluid blur-up lazyload" alt=""></a>
+                                <div class="rating-label"><i class="ri-star-fill"></i><span>4.5</span></div>
+                                <div class="cart-info">
+                                    <ul class="hover-action">
+                                        <li><button data-bs-toggle="modal" data-bs-target="#addtocart" title="Add to cart"><i class="ri-shopping-cart-line"></i></button></li>
+                                        <li><a href="javascript:void(0)" title="Add to Wishlist"><i class="ri-heart-line"></i></a></li>
+                                        <li><a href="#quickView" data-bs-toggle="modal" title="Quick View"><i class="ri-eye-line"></i></a></li>
+                                        <li><a href="compare.html" title="Compare"><i class="ri-loop-left-line"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="product-detail">
+                                <div><div class="brand-w-color"><a class="product-title" href="#!">Couture Edge</a></div><h6>Chic Mini Dress</h6><h4 class="price">$ 3.40 </h4></div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

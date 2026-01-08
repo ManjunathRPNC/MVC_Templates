@@ -1,0 +1,170 @@
+﻿<section class="small-section pb-0 deal-section">
+    <div class="collection-wrapper">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-3 collection-filter">
+                    <div class="sticky-top-section">
+                        <div class="sidenav marketplace-sidebar svg-icon-menu wo-bg">
+                            <nav>
+                                <div><div class="sidebar-back text-start d-xl-none d-block"><i class="fa fa-angle-left pe-2"></i> Back</div></div>
+                                <ul id="sub-menu" class="sm pixelstrap sm-vertical">
+                                    <li>
+                                        <a href="#!"><svg><use xlink:href="../assets/svg/icons.svg#electronic"></use></svg> electronics</a>
+                                        <ul class="mega-menu clothing-menu">
+                                            <li><div class="row m-0"><div class="col-xl-4"><div class="link-section"><h5>women's fashion</h5><ul><li><a href="#!">dresses</a></li><li><a href="#!">skirts</a></li></ul></div></div><div class="col-xl-4"><a href="#!" class="mega-menu-banner"><img src="~/assets/images/mega-menu/fashion.jpg" alt="" class="img-fluid blur-up lazyload"></a></div></div></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="#!"><svg><use xlink:href="../assets/svg/icons.svg#phone"></use></svg> mobile phones</a></li>
+                                    <li><a href="#!"><svg><use xlink:href="../assets/svg/icons.svg#men"></use></svg> men</a></li>
+                                    <li><a href="#!"><svg><use xlink:href="../assets/svg/icons.svg#toys"></use></svg> toys & kids</a></li>
+                                    <li><a href="#!"><svg><use xlink:href="../assets/svg/icons.svg#books"></use></svg> sports & books</a></li>
+                                    <li><a href="#!"><svg><use xlink:href="../assets/svg/icons.svg#iron"></use></svg> home essentials</a></li>
+                                    <li><a href="#!"><svg><use xlink:href="../assets/svg/icons.svg#decor"></use></svg> furniture</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                        <div class="d-xl-block d-none">
+                            <div class="theme-card demo-card">
+                                <h5 class="title-border">new product</h5>
+                                <div class="offer-slider slide-1">
+                                    <div>
+                                        <div class="media">
+                                            <a href=""><img class="img-fluid blur-up lazyload" src="~/assets/images/marketplace-3/product-sm/1.png" alt=""></a>
+                                            <div class="media-body align-self-center">
+                                                <div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div>
+                                                <a href="product-page(accordian).html"><h6>Golden Smart Watch</h6></a>
+                                                <h4>$10.00</h4>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="collection-sidebar-banner">
+                                <a href="#!"><img src="~/assets/images/marketplace-3/banner/6.png" class="img-fluid blur-up lazyload" alt=""></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="collection-content col-xl-9 p-0-xl">
+                    <div class="page-main-content">
+                        <div class="ratio_115">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <div class="title-basic">
+                                            <h2 class="title"><i class="ri-flashlight-fill"></i> deals of the day</h2>
+                                            <div class="timer"><p id="demo"></p></div>
+                                        </div>
+                                        <div class="g-3 g-md-4 row row-cols-2 row-cols-md-3 row-cols-lg-4">
+                                            @for (int i = 1; i <= 4; i++)
+                                            {
+                                                <div>
+                                                    <div class="basic-product theme-product-6">
+                                                        <div class="img-wrapper">
+                                                            <label class="unit-label">1 Item</label>
+                                                            <a href="product-page(accordian).html"><img src="~/assets/images/marketplace-1/product/@(i).jpg" class="img-fluid blur-up lazyload" alt=""></a>
+                                                            <div class="cart-info">
+                                                                <a href="#!" title="Add to Wishlist"><i class="ri-heart-line"></i></a>
+                                                                <a href="#!" data-bs-toggle="modal" data-bs-target="#quickView" title="Quick View"><i class="ri-eye-line"></i></a>
+                                                                <a href="compare.html" title="Compare"><i class="ri-loop-left-line"></i></a>
+                                                            </div>
+                                                        </div>
+                                                        <div class="product-detail">
+                                                            <a class="product-title" href="product-page(accordian).html">Product Name</a>
+                                                            <div class="rating-w-count"><div class="rating"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><span>(10)</span></div>
+                                                            <h4 class="price">$ 8.79<del> $10.00 </del><span class="discounted-price"> 6% Off </span></h4>
+                                                            <div class="addtocart_btn"><button class="add-button add_cart" title="Add to cart">Add to Cart</button></div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            }
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="pb-0 ratio2_1 small-section banner-section">
+                            <div class="container">
+                                <div class="row partition2">
+                                    <div class="col-md-6"><a href="category-page.html" class="collection-banner"><img src="~/assets/images/marketplace-3/banner/4.png" class="img-fluid blur-up lazyload bg-img" alt=""></a></div>
+                                    <div class="col-md-6"><a href="category-page.html" class="collection-banner"><img src="~/assets/images/marketplace-3/banner/5.png" class="img-fluid blur-up lazyload bg-img" alt=""></a></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ratio_115 bg-title small-section pb-0 wo-bg">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col">
+                                        <div class="theme-tab">
+                                            <div class="bg-title-part mt-0">
+                                                <div class="title-basic mb-0"><h2 class="title">Recommendations for you</h2></div>
+                                                <ul class="tabs tab-title w-bg">
+                                                    <li class="current"><a href="tab-4">New Products</a></li>
+                                                    <li><a href="tab-5">Featured Products</a></li>
+                                                </ul>
+                                            </div>
+                                            <div class="tab-content-cls">
+                                                <div id="tab-4" class="tab-content active default">
+                                                    <div class="g-3 g-md-4 row row-cols-2 row-cols-md-3 row-cols-lg-4">
+                                                        @for (int i = 1; i <= 4; i++)
+                                                        {
+                                                            <div>
+                                                                <div class="basic-product theme-product-6">
+                                                                    <div class="img-wrapper">
+                                                                        <label class="unit-label">1 Item</label>
+                                                                        <a href="product-page(accordian).html"><img src="~/assets/images/marketplace-1/product/@(i).jpg" class="img-fluid blur-up lazyload" alt=""></a>
+                                                                        <div class="cart-info">
+                                                                            <a href="wishlist.html" title="Add to Wishlist"><i class="ri-heart-line"></i></a>
+                                                                            <a href="#!" data-bs-toggle="modal" data-bs-target="#quickView" title="Quick View"><i class="ri-eye-line"></i></a>
+                                                                            <a href="compare.html" title="Compare"><i class="ri-loop-left-line"></i></a>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="product-detail">
+                                                                        <a class="product-title" href="product-page(accordian).html">Product Name</a>
+                                                                        <div class="rating-w-count"><div class="rating"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><span>(10)</span></div>
+                                                                        <h4 class="price">$ 10.00<del> $12.00 </del> </h4>
+                                                                        <div class="addtocart_btn"><button class="add-button add_cart" title="Add to cart">Add to Cart</button></div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        }
+                                                    </div>
+                                                </div>
+                                                <div id="tab-5" class="tab-content">
+                                                    <div class="g-3 g-md-4 row row-cols-2 row-cols-md-3 row-cols-lg-4">
+                                                        @for (int i = 4; i <= 7; i++)
+                                                        {
+                                                            <div>
+                                                                <div class="basic-product theme-product-6">
+                                                                    <div class="img-wrapper">
+                                                                        <label class="unit-label">1 Item</label>
+                                                                        <a href="product-page(accordian).html"><img src="~/assets/images/marketplace-1/product/@(i).jpg" class="img-fluid blur-up lazyload" alt=""></a>
+                                                                        <div class="cart-info">
+                                                                            <a href="wishlist.html" title="Add to Wishlist"><i class="ri-heart-line"></i></a>
+                                                                            <a href="#!" data-bs-toggle="modal" data-bs-target="#quickView" title="Quick View"><i class="ri-eye-line"></i></a>
+                                                                            <a href="compare.html" title="Compare"><i class="ri-loop-left-line"></i></a>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="product-detail">
+                                                                        <a class="product-title" href="product-page(accordian).html">Featured Product</a>
+                                                                        <div class="rating-w-count"><div class="rating"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div><span>(10)</span></div>
+                                                                        <h4 class="price">$ 15.00<del> $20.00 </del> </h4>
+                                                                        <div class="addtocart_btn"><button class="add-button add_cart" title="Add to cart">Add to Cart</button></div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        }
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

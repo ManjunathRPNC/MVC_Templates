@@ -1,0 +1,47 @@
+﻿<div class="title1 section-t-space">
+    <h4>exclusive products</h4>
+    <h2 class="title-inner1">everyday casual</h2>
+</div>
+<section class="section-b-space pt-0 ratio_asos">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="theme-tab">
+                    <ul class="tabs tab-title">
+                        <li class="current"><a href="tab-4">DRESSES</a></li>
+                        <li><a href="tab-5">TOPS</a></li>
+                        <li><a href="tab-6">WINTER WEAR</a></li>
+                    </ul>
+                    <div class="tab-content-cls">
+                        <div id="tab-4" class="tab-content active default">
+                            <div class="g-3 g-md-4 row row-cols-2 row-cols-md-3 row-cols-xl-4">
+                                @for (int i = 5; i <= 8; i++)
+                                {
+                                    <div>
+                                        <div class="basic-product theme-product-1">
+                                            <div class="overflow-hidden">
+                                                <div class="img-wrapper">
+                                                    <a href="@Url.Action("Product", "Home")"><img src="~/assets/images/fashion-1/product/@(i).jpg" class="img-fluid blur-up lazyload" alt=""></a>
+                                                    <div class="rating-label"><i class="ri-star-fill"></i><span>4.5</span></div>
+                                                    <div class="cart-info">
+                                                        <button data-bs-toggle="modal" data-bs-target="#addtocart" title="Add to cart"><i class="ri-shopping-cart-line"></i></button>
+                                                    </div>
+                                                </div>
+                                                <div class="product-detail">
+                                                    <h6>Tab Product @i</h6>
+                                                    <h4 class="price">$50.00</h4>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+                        <div id="tab-5" class="tab-content"><p class="text-center p-5">Top Content Here</p></div>
+                        <div id="tab-6" class="tab-content"><p class="text-center p-5">Winter Content Here</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

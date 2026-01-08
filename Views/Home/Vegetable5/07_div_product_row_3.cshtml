@@ -1,0 +1,39 @@
+﻿<div class="bag-product ratio_square section-t-space">
+    <div class="container-fluid p-0">
+        <div class="row">
+            <div class="col-12">
+                <div class="title8">
+                    <h2>vegetables & Seasonal Fruits</h2>
+                    <p>Summer & Monsoon Seasonal Fruits</p>
+                </div>
+            </div>
+            <div class="col-12">
+                <div class="slide-6-veg slick-sm-margin no-arrow">
+                    @for (int i = 0; i < 7; i++)
+                    {
+                        <div class="product-box product-style-5">
+                            <a href="product-page(left-sidebar).html"><h6>Lemon - Organically Grown (Loose)</h6></a>
+                            <h5>1 Kg</h5>
+                            <h4>$5.00</h4>
+                            <div class="addtocart_btn">
+                                <button class="add-button add_cart" title="Add to cart"><i class="fa fa-plus"></i></button>
+                                <div class="qty-box cart_qty">
+                                    <div class="input-group">
+                                        <button type="button" class="btn quantity-left-minus" data-type="minus" data-field=""><i class="fa fa-minus"></i></button>
+                                        <input type="text" name="quantity" class="form-control input-number qty-input" value="1">
+                                        <button type="button" class="btn quantity-right-plus" data-type="plus" data-field=""><i class="fa fa-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="img-wrapper">
+                                <div class="front">
+                                    <a href="product-page(left-sidebar).html"><img alt="" src="~/assets/images/vegetables/pro/png/@(i + 1).png" class="img-fluid blur-up lazyload bg-img"></a>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

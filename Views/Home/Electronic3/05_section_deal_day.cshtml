@@ -1,0 +1,53 @@
+﻿<section class="ratio_square">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <div class="title-basic">
+                    <h2 class="title"><i class="ri-flashlight-fill"></i> deals of the day</h2>
+                    <div class="timer">
+                        <p id="demo">
+                            <span>25 <span class="padding-l">:</span> <span class="timer-cal">Days</span></span>
+                            <span>22 <span class="padding-l">:</span> <span class="timer-cal">Hrs</span></span>
+                            <span>13 <span class="padding-l">:</span> <span class="timer-cal">Min</span></span>
+                            <span>57 <span class="timer-cal">Sec</span></span>
+                        </p>
+                    </div>
+                </div>
+                <div class="product-5 product-m no-arrow">
+                    @for (int i = 1; i <= 6; i++)
+                    {
+                        <div class="product-box">
+                            <div class="img-wrapper">
+                                <a href="#!"><img src="~/assets/images/electronics-1/product/@(i).jpg" class="img-fluid blur-up lazyload" alt=""></a>
+                                <div class="cart-info">
+                                    <button data-bs-toggle="modal" data-bs-target="#addtocart" title="Add to cart"><i class="ri-shopping-cart-line"></i></button>
+                                    <a href="#!" title="Add to Wishlist"><i class="ri-heart-line"></i></a>
+                                    <a href="#quickView" data-bs-toggle="modal" title="Quick View"><i class="ri-eye-line"></i></a>
+                                </div>
+                            </div>
+                            <div class="product-detail">
+                                <div class="brand-w-color"><a href="#!">Digital Brand</a></div>
+
+                                <div class="rating">
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                    <i class="fa fa-star"></i>
+                                </div>
+
+                                <h6>Smart Product @i</h6>
+
+                                <h4 class="price">
+                                    $100.00
+                                    <del>$120.00</del>
+                                    <span class="discounted-price">20% Off</span>
+                                </h4>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,31 @@
+﻿<div class="title1 section-t-space">
+    <h4>recent story</h4>
+    <h2 class="title-inner1">trending products</h2>
+</div>
+<section class="section-b-space pt-0 ratio_square">
+    <div class="container">
+        <div class="g-3 g-md-4 row row-cols-2 row-cols-md-3 row-cols-xl-4">
+            @for (int i = 1; i <= 8; i++)
+            {
+                <div>
+                    <div class="basic-product theme-product-6">
+                        <div class="img-wrapper">
+                            <a href="#!"><img src="~/assets/images/fashion-6/product/@(i).jpg" class="img-fluid blur-up lazyload" alt=""></a>
+                            <div class="cart-info">
+                                <a href="#!" title="Add to Wishlist"><i class="ri-heart-line"></i></a>
+                                <a href="#quickView" data-bs-toggle="modal" title="Quick View"><i class="ri-eye-line"></i></a>
+                                <a href="compare.html" title="Compare"><i class="ri-loop-left-line"></i></a>
+                            </div>
+                        </div>
+                        <div class="product-detail">
+                            <a class="product-title" href="#!">Boyfriend Shirts</a>
+                            <div class="rating-w-count mb-0 d-sm-flex d-none"><div class="rating"><i class="ri-star-fill pe-0"></i> <i class="ri-star-fill pe-0"></i> <i class="ri-star-fill pe-0"></i> <i class="ri-star-fill pe-0"></i> <i class="ri-star-fill pe-0"></i></div><span>(10)</span></div>
+                            <h4 class="price">$ 3.15 <del>$4.20</del><span class="discounted-price"> 10% Off </span></h4>
+                            <div class="addtocart_btn"><button class="add-button add_cart" title="Add to cart">Add to Cart</button></div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>

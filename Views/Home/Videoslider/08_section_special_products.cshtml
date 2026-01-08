@@ -1,0 +1,35 @@
+﻿<section class="section-b-space box-product">
+    <div class="full-box">
+        <div class="container">
+            <div class="title4">
+                <h2 class="title-inner4">special products</h2>
+                <div class="line"><span></span></div>
+            </div>
+            <div class="row">
+                @for (int i = 1; i <= 8; i += 2)
+                {
+                    <div class="col-xl-3 col-md-6 col-sm-12">
+                        <div class="theme-card">
+                            <div class="offer-slider">
+                                <div>
+                                    <div class="product-box2 product-box">
+                                        <div class="media img-wrapper">
+                                            <div class="front"><a href="product-page(accordian).html"><img src="~/assets/images/video-slider/product-sm/@(i).jpg" class="img-fluid blur-up lazyload ps-3" alt=""></a></div>
+                                            <div class="media-body align-self-center"><div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div><a href="product-page(accordian).html"><h6>Gym Coords Set</h6></a><h4>$17.40</h4></div>
+                                        </div>
+                                    </div>
+                                    <div class="product-box2 product-box">
+                                        <div class="media img-wrapper">
+                                            <div class="front"><a href="product-page(accordian).html"><img src="~/assets/images/video-slider/product-sm/@(i + 1).jpg" class="img-fluid blur-up lazyload ps-3" alt=""></a></div>
+                                            <div class="media-body align-self-center"><div class="rating"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i></div><a href="product-page(accordian).html"><h6>Grey Sport Set</h6></a><h4>$24.50</h4></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</section>

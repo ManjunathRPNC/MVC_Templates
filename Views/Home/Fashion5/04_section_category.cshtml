@@ -1,0 +1,18 @@
+﻿<section class="section-b-space">
+    <div class="container">
+        <div class="title2 text-start"><h2 class="title-inner2 p-0">Shop By Category</h2></div>
+        <div class="row margin-default ratio_square">
+            @for (int i = 1; i <= 6; i++)
+            {
+                <div class="col-xl-2 col-sm-3 col-4">
+                    <a href="category-page.html">
+                        <div class="img-category">
+                            <div class="img-sec"><img src="~/assets/images/fashion-5/category/@(i).png" class="img-fluid bg-img" alt=""></div>
+                            <h4> @(i == 1 ? "Bikiniwear" : i == 2 ? "Loungewear" : i == 3 ? "Panties" : i == 4 ? "Shapewear" : i == 5 ? "Sleepwear" : "Swimwear") </h4>
+                        </div>
+                    </a>
+                </div>
+            }
+        </div>
+    </div>
+</section>

@@ -1,0 +1,36 @@
+﻿<section class="addtocart_count ratio_square">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <div class="title-basic">
+                    <h2 class="title font-fraunces"><i class="ri-flashlight-fill"></i> recently viewd</h2>
+                </div>
+            </div>
+            <div class="col-12">
+                <div class="product-5 product-m no-arrow">
+                    @for (int i = 7; i <= 12; i++)
+                    {
+                        <div class="basic-product theme-product-7">
+                            <div class="img-wrapper">
+                                <a href="product-page(accordian).html"><img src="~/assets/images/vegetables-1/product/@(i).png" class="img-fluid blur-up lazyload" alt=""></a>
+                                <a href="#quickView" class="quick-option" data-bs-toggle="modal" title="Quick View"><i class="ri-search-line"></i></a>
+                            </div>
+                            <div class="product-detail">
+                                <a class="product-title" href="product-page(accordian).html">Handpicked Tomatoes</a>
+                                <h4 class="price">$ 10.50</h4>
+                                <div class="rating-w-count mb-0">
+                                    <div class="rating"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
+                                    <span>(10)</span>
+                                </div>
+                                <div class="product-action">
+                                    <a href="#!" title="Add to Wishlist"><i class="ri-heart-line"></i></a>
+                                    <button data-bs-toggle="modal" data-bs-target="#addtocart" title="Add to cart"><i class="ri-shopping-cart-line"></i>Add to cart</button>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

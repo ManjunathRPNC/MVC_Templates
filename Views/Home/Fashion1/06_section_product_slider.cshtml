@@ -1,0 +1,48 @@
+﻿<section class="section-b-space pt-0 ratio_asos">
+    <div class="container">
+        <div class="g-3 g-md-4 row row-cols-2 row-cols-md-3 row-cols-xl-4">
+            @for (int i = 1; i <= 4; i++)
+            {
+                <div>
+                    <div class="basic-product theme-product-1">
+                        <div class="overflow-hidden">
+                            <div class="img-wrapper">
+                                @if (i == 1)
+                                {
+                                    <div class="ribbon"><span>Exclusive</span></div>
+                                }
+                                <a href="@Url.Action("Product", "Home")">
+                                    <img src="~/assets/images/fashion-1/product/@(i).jpg" class="img-fluid blur-up lazyload" alt="">
+                                </a>
+                                <div class="rating-label"><i class="ri-star-fill"></i><span>4.5</span></div>
+                                <div class="cart-info">
+                                    <a href="#!" title="Add to Wishlist" class="wishlist-icon"><i class="ri-heart-line"></i></a>
+                                    <button data-bs-toggle="modal" data-bs-target="#addtocart" title="Add to cart"><i class="ri-shopping-cart-line"></i></button>
+                                    <a href="#!" data-bs-toggle="modal" data-bs-target="#quickView" title="Quick View"><i class="ri-eye-line"></i></a>
+                                    <a href="compare.html" title="Compare"><i class="ri-loop-left-line"></i></a>
+                                </div>
+                            </div>
+                            <div class="product-detail">
+                                <div>
+                                    <div class="brand-w-color">
+                                        <a class="product-title" href="@Url.Action("Product", "Home")">Glamour Gaze</a>
+                                        <div class="color-panel">
+                                            <ul>
+                                                <li style="background-color: papayawhip;"></li>
+                                                <li style="background-color: burlywood;"></li>
+                                                <li style="background-color: gainsboro;"></li>
+                                            </ul>
+                                            <span>+2</span>
+                                        </div>
+                                    </div>
+                                    <h6>Boyfriend Shirts</h6>
+                                    <h4 class="price">$ 2.79 <del>$3.00</del> <span class="discounted-price">7% Off</span></h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</section>

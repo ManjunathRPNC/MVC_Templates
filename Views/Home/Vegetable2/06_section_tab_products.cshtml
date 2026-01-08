@@ -1,0 +1,73 @@
+﻿<section class="addtocart_count ratio_square bg-title wo-bg">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <div class="theme-tab">
+                    <div class="bg-title-part title-basic">
+                        <h2 class="title font-fraunces">RECOMMENDATIONS FOR YOU</h2>
+                        <ul class="tabs tab-title">
+                            <li class="current"><a href="tab-4">Fruits</a></li>
+                            <li><a href="tab-5">Vegetables</a></li>
+                        </ul>
+                    </div>
+                    <div class="tab-content-cls">
+                        <div id="tab-4" class="tab-content active default">
+                            <div class="g-3 g-md-4 row row-cols-2 row-cols-md-3 row-cols-lg-4 row-cols-xl-5">
+                                @for (int i = 1; i <= 5; i++)
+                                {
+                                    <div>
+                                        <div class="basic-product theme-product-7">
+                                            <div class="img-wrapper">
+                                                <a href="product-page(accordian).html"><img src="~/assets/images/vegetables-1/product/@(i).png" class="img-fluid blur-up lazyload" alt=""></a>
+                                                <a href="#!" class="quick-option" data-bs-toggle="modal" data-bs-target="#quickView" title="Quick View"><i class="ri-search-line"></i></a>
+                                            </div>
+                                            <div class="product-detail">
+                                                <a class="product-title" href="product-page(accordian).html">Deliciously Sweet Strawberry</a>
+                                                <h4 class="price">$ 8.90</h4>
+                                                <div class="rating-w-count mb-0">
+                                                    <div class="rating"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
+                                                    <span>(10)</span>
+                                                </div>
+                                                <div class="product-action">
+                                                    <a href="#!" title="Add to Wishlist"><i class="ri-heart-line"></i></a>
+                                                    <button data-bs-toggle="modal" data-bs-target="#addtocart" title="Add to cart"><i class="ri-shopping-cart-line"></i>Add to cart</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+                        <div id="tab-5" class="tab-content">
+                            <div class="g-3 g-md-4 row row-cols-2 row-cols-md-3 row-cols-lg-4 row-cols-xl-5">
+                                @for (int i = 7; i <= 11; i++)
+                                {
+                                    <div>
+                                        <div class="basic-product theme-product-7">
+                                            <div class="img-wrapper">
+                                                <a href="product-page(accordian).html"><img src="~/assets/images/vegetables-1/product/@(i).png" class="img-fluid blur-up lazyload" alt=""></a>
+                                                <a href="#!" class="quick-option" data-bs-toggle="modal" data-bs-target="#quickView" title="Quick View"><i class="ri-search-line"></i></a>
+                                            </div>
+                                            <div class="product-detail">
+                                                <a class="product-title" href="product-page(accordian).html">Fresh Vegetables</a>
+                                                <h4 class="price">$ 10.50</h4>
+                                                <div class="rating-w-count mb-0">
+                                                    <div class="rating"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
+                                                    <span>(10)</span>
+                                                </div>
+                                                <div class="product-action">
+                                                    <a href="#!" title="Add to Wishlist"><i class="ri-heart-line"></i></a>
+                                                    <button data-bs-toggle="modal" data-bs-target="#addtocart" title="Add to cart"><i class="ri-shopping-cart-line"></i>Add to cart</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

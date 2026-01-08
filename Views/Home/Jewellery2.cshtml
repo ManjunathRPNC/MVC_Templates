@@ -1,0 +1,67 @@
+﻿@{
+    ViewData["Title"] = "Jewellery 2 Store";
+    ViewData["BodyClass"] = "theme-color-5"; // Specific for Jewellery 2
+    ViewData["Favicon"] = "~/assets/images/jewellery-2/favicon.png";
+}
+
+@section Styles {
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600;700&display=swap" rel="stylesheet">
+}
+
+<partial name="Jewellery2/01_header" />
+
+<partial name="Jewellery2/02_home_slider" />
+
+<partial name="Jewellery2/03_collection_banner_top" />
+
+<partial name="Jewellery2/04_collection_banner_middle" />
+
+<partial name="Jewellery2/05_category_rounded" />
+
+<partial name="Jewellery2/06_title_paragraph" />
+
+<partial name="Jewellery2/07_product_slider" />
+
+<partial name="Jewellery2/08_parallax_banner" />
+
+<partial name="Jewellery2/09_service" />
+
+<partial name="Jewellery2/10_product_center_layout" />
+
+<partial name="Jewellery2/11_category_list" />
+
+<partial name="Jewellery2/12_timer_banner" />
+
+<partial name="Jewellery2/13_product_slider_bottom" />
+
+<partial name="Jewellery2/14_instagram" />
+
+<partial name="Jewellery2/15_footer" />
+
+<partial name="Jewellery2/16_modals" />
+<partial name="Jewellery2/17_quickview" />
+<partial name="Jewellery2/18_cart_modal" />
+<partial name="Jewellery2/19_cart_offcanvas" />
+<partial name="Jewellery2/20_theme_settings" />
+<div class="tap-top"><div><i class="ri-arrow-up-double-line"></i></div></div>
+
+@section Scripts {
+    <script src="~/assets/js/jquery-ui.min.js"></script>
+    <script src="~/assets/js/slick-animation.min.js"></script>
+    <script src="~/assets/js/custom-slick-animated.js"></script>
+    <script>
+        $(window).on('load', function () {
+            setTimeout(function () {
+                $('#exampleModal').modal('show');
+            }, 2500);
+        });
+
+        function openSearch() {
+            document.getElementById("search-overlay").style.display = "block";
+        }
+
+        function closeSearch() {
+            document.getElementById("search-overlay").style.display = "none";
+        }
+    </script>
+}

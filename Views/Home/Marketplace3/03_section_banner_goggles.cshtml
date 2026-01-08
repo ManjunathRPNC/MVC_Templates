@@ -1,0 +1,19 @@
+﻿<section class="banner-goggles banner-padding ratio2_1">
+    <div class="container">
+        <div class="row g-4">
+            @for (int i = 1; i <= 3; i++)
+            {
+                <div class="col-md-4">
+                    <a href="category-page.html" class="collection-banner">
+                        <div class="ldr-bg">
+                            <div class="contain-banner banner-3">
+                                <div><h4></h4><h2></h2><h6></h6></div>
+                            </div>
+                        </div>
+                        <img src="~/assets/images/marketplace-3/banner/@(i).png" class="img-fluid blur-up lazyload bg-img" alt="">
+                    </a>
+                </div>
+            }
+        </div>
+    </div>
+</section>

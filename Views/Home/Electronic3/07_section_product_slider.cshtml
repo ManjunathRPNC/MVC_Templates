@@ -1,0 +1,37 @@
+﻿<section class="container">
+    <div class="row">
+        <div class="col-xl-2">
+            <header class="left-header left-header-relative">
+                <div class="metro"><div class="main-menu"><div class="menu-left"><div class="left-sidebar_center"><ul id="sub-menu" class="sm pixelstrap sm-vertical"><li><a href="#!">What's New</a></li><li><a href="#!">Trending now</a></li><li><a href="#!">On sale</a></li></ul></div></div></div></div>
+            </header>
+        </div>
+        <div class="col-xl-10">
+            <div class="ratio_square">
+                <div class="container p-0">
+                    <div class="g-3 g-md-4 row row-cols-2 row-cols-md-3 row-cols-xl-4">
+                        @for (int i = 1; i <= 8; i++)
+                        {
+                            <div>
+                                <div class="basic-product theme-product-5">
+                                    <div class="img-wrapper">
+                                        <a href="#!"><img src="~/assets/images/electronics-1/product/@(i).jpg" class="img-fluid blur-up lazyload" alt=""></a>
+                                        <div class="cart-info">
+                                            <button data-bs-toggle="modal" data-bs-target="#addtocart"><i class="ri-shopping-cart-line"></i></button>
+                                            <a href="#!"><i class="ri-heart-line"></i></a>
+                                            <a href="#quickView" data-bs-toggle="modal"><i class="ri-eye-line"></i></a>
+                                        </div>
+                                    </div>
+                                    <div class="product-detail">
+                                        <div class="brand-w-color"><a href="#!">Brand @i</a></div>
+                                        <h6>Product Name @i</h6>
+                                        <h4 class="price">$50.00</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
